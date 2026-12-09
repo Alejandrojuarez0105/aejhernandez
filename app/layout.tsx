@@ -73,6 +73,10 @@ const personJsonLd = {
     "Neo4j",
     "UML",
   ],
+  nationality: {
+    "@type": "Country",
+    name: "Guatemala",
+  },
   address: {
     "@type": "PostalAddress",
     addressLocality: "Santander",
