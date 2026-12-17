@@ -54,6 +54,10 @@ export default function About() {
           <p className="text-[var(--text-muted)] text-sm leading-relaxed max-w-lg">
             {t.about.p4}
           </p>
+
+          <p className="text-[var(--text-muted)] text-sm leading-relaxed max-w-lg">
+            {t.about.p5}
+          </p>
           </div>
 
           {/* Foto de perfil */}

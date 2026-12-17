@@ -20,9 +20,12 @@ export const translations = {
     hero: {
       available: "Disponible para proyectos",
       role: "// Full Stack Developer & Database Engineer",
-      tagline1: "Desarrollo aplicaciones web y soluciones de software que permiten automatizar procesos, organizar información y mejorar la experiencia de los usuarios.",
-      tagline2: "Trabajo tanto en la parte visual de las aplicaciones como en la lógica interna y la gestión de datos, participando en todas las fases del desarrollo de un proyecto.",
-      tagline3: "Antes de programar, me aseguro de entender bien qué se necesita: realizo el análisis de requisitos, defino cómo lo usarán las personas y represento la información clave del proyecto, apoyándome en metodologías ordenadas.",
+      tagline1:
+        "Desarrollo aplicaciones web y soluciones de software que permiten automatizar procesos, organizar información y mejorar la experiencia de los usuarios.",
+      tagline2:
+        "Trabajo tanto en la parte visual de las aplicaciones como en la lógica interna y la gestión de datos, participando en todas las fases del desarrollo de un proyecto.",
+      tagline3:
+        "Antes de programar, me aseguro de entender bien qué se necesita: realizo el análisis de requisitos, defino cómo lo usarán las personas y represento la información clave del proyecto, apoyándome en metodologías ordenadas.",
       ctaContact: "Hablemos →",
       ctaProjects: "Ver proyectos ↓",
       stats: [
@@ -35,10 +38,11 @@ export const translations = {
     about: {
       kicker: "// sobre mí",
       title: "Cómo empezó todo",
-      p1: "Desde pequeño me preguntaba cómo era posible que una televisión pudiera transmitir imágenes o cómo funcionaban los teléfonos. Todo empezó como curiosidad, pero con el tiempo se convirtió en algo más. Los videojuegos y los juegos móviles despertaron en mí no solo ganas de jugar, sino de entender cómo estaban hechos… e incluso de crear los míos propios.",
+      p1: "Desde pequeño me preguntaba cómo era posible que una televisión pudiera transmitir imágenes o cómo funcionaban los teléfonos. Todo empezó como curiosidad, pero con el tiempo se convirtió en algo más. Los videojuegos y los juegos móviles despertaron en mí no solo ganas de jugar, sino de entender cómo estaban hechos… e incluso de crear propios.",
       p2: "En 2021 tuve la oportunidad de estudiar un bachillerato orientado a programación. En 2022 empecé con lenguajes como C y C++ y me adentré de lleno en este mundo, desarrollando proyectos y aprendiendo de forma constante. Incluso antes de eso, ya experimentaba modificando videojuegos, instalando mods o investigando fallos, sin darme cuenta de que estaba dando mis primeros pasos en el ámbito de la tecnología y la seguridad.",
-      p3: "Con el tiempo, fui ampliando mis conocimientos: desde bases de datos hasta desarrollo backend y frontend. Hoy disfruto trabajando en todo el stack, ya que me permite tener una visión completa y control total de lo que construyo.",
-      p4: "Me especializo en diseñar sistemas donde los datos fluyen de forma eficiente, desde el modelo de base de datos hasta la interfaz que los presenta. Trabajo con bases de datos relacionales, documentales y de grafos, adaptándome siempre a las necesidades del problema.",
+      p3: "Desde 2023 compagino la carrera con mi trabajo en el Departamento de Ordenación Académica de la universidad, donde organizo horarios, calendarios de exámenes y datos académicos de 14 grados y más de 170 docentes. Ver de cerca cuánto tiempo y cuántos errores genera planificar todo a mano en hojas de cálculo es lo que me llevó a crear Davidario.",
+      p4: "Con el tiempo, fui ampliando mis conocimientos: desde bases de datos hasta desarrollo backend y frontend. Hoy disfruto trabajando en todo el stack, ya que me permite tener una visión completa y control total de lo que construyo.",
+      p5: "Me especializo en diseñar sistemas donde los datos fluyen de forma eficiente, desde el modelo de base de datos hasta la interfaz que los presenta. Trabajo con bases de datos relacionales, documentales y de grafos, adaptándome siempre a las necesidades del problema.",
       stats: [
         { num: "4+", lbl: "años programando" },
         { num: "6+", lbl: "motores de BD" },
@@ -55,7 +59,7 @@ export const translations = {
         {
           year: "2023",
           title: "Fundamentos sólidos en Java",
-          desc: "Aprendizaje de Java enfocado en programación orientada a objetos (POO) y programación estructurada. Desarrollo de una base sólida en diseño, organización del código y buenas prácticas.",
+          desc: "Aprendizaje de Java enfocado en programación orientada a objetos (POO) y programación estructurada. Desarrollo de una base sólida en diseño, organización del código y buenas prácticas. Inicio del Grado en Ingeniería Informática y de mis prácticas en el Departamento de Ordenación Académica de la universidad.",
         },
         {
           year: "2024",
@@ -77,7 +81,8 @@ export const translations = {
     stack: {
       kicker: "// tecnologías",
       title: "Stack tecnológico",
-      subtitle: "Herramientas y lenguajes con los que trabajo. Desde el modelo de datos hasta la interfaz.",
+      subtitle:
+        "Herramientas y lenguajes con los que trabajo. Desde el modelo de datos hasta la interfaz.",
       categories: {
         frontend: "Frontend",
         backend: "Backend",
@@ -102,7 +107,8 @@ export const translations = {
     projects: {
       kicker: "// proyectos",
       title: "Proyectos destacados",
-      subtitle: "Desde análisis de sistemas para clientes reales hasta aplicaciones full stack en construcción.",
+      subtitle:
+        "Desde análisis de sistemas para clientes reales hasta aplicaciones full stack en construcción.",
       highlight: "Destacado",
       viewAll: "Ver todos los repositorios en GitHub ↗",
       talk: "Hablemos →",
@@ -113,19 +119,21 @@ export const translations = {
       },
       items: [
         {
+          name: "Davidario – Análisis",
           status: "done",
           role: "Analista de sistemas",
           desc: "Generador de fechas de exámenes desarrollado para un cliente real. Incluye modelo del dominio, actores y casos de uso, prototipos, priorización y documentación completa de sesiones en UML y Markdown.",
         },
         {
+          name: "Davidario – Aplicación",
           status: "wip",
           role: "Full Stack Developer",
-          desc: "Plataforma web para un restaurante con sistema de reservas de mesas y videojuegos, reseñas de usuarios y gestión de eventos. Backend en C# con SQL Server, frontend en React + TypeScript + Vite.",
+          desc: "Implementación del sistema analizado en Davidario – Análisis. Genera automáticamente el calendario de exámenes asignando fecha, hora, aula y profesor, respetando el aforo y evitando solapamientos, con consulta y exportación por rol (CSV/PDF).",
         },
         {
           status: "wip",
           role: "Full Stack Developer",
-          desc: "Este portfolio. Diseñado y construido desde cero con Next.js, TypeScript y Tailwind CSS. Enfocado en rendimiento, diseño oscuro y experiencia de usuario limpia.",
+          desc: "Plataforma web para un restaurante con sistema de reservas de mesas y videojuegos, reseñas de usuarios y gestión de eventos. Backend en C# con SQL Server, frontend en React + TypeScript + Vite.",
         },
         {
           name: "¿Próximo proyecto?",
@@ -139,7 +147,8 @@ export const translations = {
       kicker: "// contacto",
       title1: "Construyamos algo",
       title2: "juntos",
-      subtitle: "Abierto a proyectos freelance, colaboraciones y oportunidades laborales. Si tienes una idea o un proyecto en mente, hablemos.",
+      subtitle:
+        "Abierto a proyectos freelance, colaboraciones y oportunidades laborales. Si tienes una idea o un proyecto en mente, hablemos.",
       links: [
         { label: "GitHub", desc: "Mis repositorios y proyectos" },
         { label: "LinkedIn", desc: "Mi perfil profesional" },
@@ -161,8 +170,7 @@ export const translations = {
     testimonials: {
       kicker: "// testimonios",
       title: "Lo que dicen de mí",
-      subtitle:
-        "Opiniones de personas con las que he trabajado o colaborado.",
+      subtitle: "Opiniones de personas con las que he trabajado o colaborado.",
       empty:
         "Aún no hay testimonios. ¿Hemos trabajado juntos? ¡Sé el primero en dejar uno!",
       leaveButton: "Dejar testimonio",
@@ -177,10 +185,12 @@ export const translations = {
         name: "Nombre",
         namePlaceholder: "Tu nombre",
         role: "Rol / Profesión",
-        rolePlaceholder: "Ej: CEO en Empresa, Ingeniero de Software, Cliente...",
+        rolePlaceholder:
+          "Ej: CEO en Empresa, Ingeniero de Software, Cliente...",
         email: "Correo electrónico",
         emailPlaceholder: "tu@correo.com",
-        emailNote: "No se publica. Solo para confirmar que el testimonio es tuyo.",
+        emailNote:
+          "No se publica. Solo para confirmar que el testimonio es tuyo.",
         message: "Testimonio",
         messagePlaceholder: "Cuéntanos tu experiencia trabajando conmigo...",
         linkedin: "LinkedIn (opcional)",
@@ -199,7 +209,8 @@ export const translations = {
         error: "Hubo un error al enviar. Inténtalo de nuevo.",
         rateLimited:
           "Has enviado demasiados testimonios. Espera unos minutos e inténtalo de nuevo.",
-        required: "El nombre, el rol, el correo y el testimonio son obligatorios.",
+        required:
+          "El nombre, el rol, el correo y el testimonio son obligatorios.",
         invalidEmail: "Introduce un correo electrónico válido.",
       },
     },
@@ -229,9 +240,12 @@ export const translations = {
     hero: {
       available: "Available for projects",
       role: "// Full Stack Developer & Database Engineer",
-      tagline1: "I build web applications and software solutions that automate processes, organize information and improve the user experience.",
-      tagline2: "I work on both the visual side of the applications and the internal logic and data management, taking part in every phase of a project.",
-      tagline3: "Before coding, I make sure I understand what's needed: I carry out requirements analysis, define how people will use the product and map out the project's key information, supported by structured methodologies.",
+      tagline1:
+        "I build web applications and software solutions that automate processes, organize information and improve the user experience.",
+      tagline2:
+        "I work on both the visual side of the applications and the internal logic and data management, taking part in every phase of a project.",
+      tagline3:
+        "Before coding, I make sure I understand what's needed: I carry out requirements analysis, define how people will use the product and map out the project's key information, supported by structured methodologies.",
       ctaContact: "Let's talk →",
       ctaProjects: "View projects ↓",
       stats: [
@@ -246,8 +260,9 @@ export const translations = {
       title: "How it all started",
       p1: "Ever since I was a kid I wondered how a television could transmit images or how phones worked. It all began as curiosity, but over time it became something more. Video games and mobile games sparked in me not just the urge to play, but to understand how they were made… and even to create my own.",
       p2: "In 2021 I had the chance to study a programming-focused high school program. In 2022 I started with languages like C and C++ and dove fully into this world, building projects and learning constantly. Even before that, I was already experimenting by modding games, installing mods or investigating bugs, without realizing I was taking my first steps into technology and security.",
-      p3: "Over time I kept broadening my knowledge: from databases to backend and frontend development. Today I enjoy working across the whole stack, since it gives me a complete view and full control over what I build.",
-      p4: "I specialize in designing systems where data flows efficiently, from the database model to the interface that presents it. I work with relational, document and graph databases, always adapting to the needs of the problem.",
+      p3: "Since 2023 I have combined my degree with work at the university's Office of Academic Affairs, where I organize timetables, exam calendars and academic data for 14 degrees and more than 170 faculty members. Seeing first-hand how much time and how many errors come from planning everything by hand in spreadsheets is what led me to build Davidario.",
+      p4: "Over time I kept broadening my knowledge: from databases to backend and frontend development. Today I enjoy working across the whole stack, since it gives me a complete view and full control over what I build.",
+      p5: "I specialize in designing systems where data flows efficiently, from the database model to the interface that presents it. I work with relational, document and graph databases, always adapting to the needs of the problem.",
       stats: [
         { num: "4+", lbl: "years coding" },
         { num: "6+", lbl: "database engines" },
@@ -264,7 +279,7 @@ export const translations = {
         {
           year: "2023",
           title: "Solid foundations in Java",
-          desc: "Learning Java focused on object-oriented programming (OOP) and structured programming. Building a solid foundation in design, code organization and best practices.",
+          desc: "Learning Java focused on object-oriented programming (OOP) and structured programming. Building a solid foundation in design, code organization and best practices. Started my Computer Engineering degree and my internship at the university's Office of Academic Affairs.",
         },
         {
           year: "2024",
@@ -286,7 +301,8 @@ export const translations = {
     stack: {
       kicker: "// technologies",
       title: "Tech stack",
-      subtitle: "Tools and languages I work with. From the data model to the interface.",
+      subtitle:
+        "Tools and languages I work with. From the data model to the interface.",
       categories: {
         frontend: "Frontend",
         backend: "Backend",
@@ -311,7 +327,8 @@ export const translations = {
     projects: {
       kicker: "// projects",
       title: "Featured projects",
-      subtitle: "From systems analysis for real clients to full stack applications under construction.",
+      subtitle:
+        "From systems analysis for real clients to full stack applications under construction.",
       highlight: "Featured",
       viewAll: "View all repositories on GitHub ↗",
       talk: "Let's talk →",
@@ -322,19 +339,21 @@ export const translations = {
       },
       items: [
         {
+          name: "Davidario – Analysis",
           status: "done",
           role: "Systems analyst",
           desc: "Exam-date generator built for a real client. Includes domain model, actors and use cases, prototypes, prioritization and full session documentation in UML and Markdown.",
         },
         {
+          name: "Davidario – Application",
           status: "wip",
           role: "Full Stack Developer",
-          desc: "Web platform for a restaurant with a table and arcade reservation system, user reviews and event management. Backend in C# with SQL Server, frontend in React + TypeScript + Vite.",
+          desc: "Implementation of the system designed in Davidario – Analysis. It automatically generates the exam calendar by assigning date, time, room and examiner to each exam, respecting room capacity and avoiding overlaps, with role-based viewing and export (CSV/PDF).",
         },
         {
           status: "wip",
           role: "Full Stack Developer",
-          desc: "This portfolio. Designed and built from scratch with Next.js, TypeScript and Tailwind CSS. Focused on performance, a dark design and a clean user experience.",
+          desc: "Web platform for a restaurant with a table and arcade reservation system, user reviews and event management. Backend in C# with SQL Server, frontend in React + TypeScript + Vite.",
         },
         {
           name: "Next project?",
@@ -348,7 +367,8 @@ export const translations = {
       kicker: "// contact",
       title1: "Let's build something",
       title2: "together",
-      subtitle: "Open to freelance projects, collaborations and job opportunities. If you have an idea or a project in mind, let's talk.",
+      subtitle:
+        "Open to freelance projects, collaborations and job opportunities. If you have an idea or a project in mind, let's talk.",
       links: [
         { label: "GitHub", desc: "My repositories and projects" },
         { label: "LinkedIn", desc: "My professional profile" },
@@ -402,8 +422,7 @@ export const translations = {
         cancel: "Cancel",
         success:
           "Almost there! We've sent you an email: click the link to confirm your testimonial.",
-        successSpamNote:
-          "(It might land in your spam or promotions folder)",
+        successSpamNote: "(It might land in your spam or promotions folder)",
         error: "There was an error sending it. Please try again.",
         rateLimited:
           "You've sent too many testimonials. Please wait a few minutes and try again.",
