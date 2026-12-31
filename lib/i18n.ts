@@ -19,7 +19,7 @@ export const translations = {
     },
     hero: {
       available: "Disponible para proyectos",
-      role: "// Full Stack Developer & Database Engineer",
+      role: "// Full Stack Developer & Ingeniero Informático",
       tagline1:
         "Desarrollo aplicaciones web y soluciones de software que permiten automatizar procesos, organizar información y mejorar la experiencia de los usuarios.",
       tagline2:
@@ -214,7 +214,11 @@ export const translations = {
         invalidEmail: "Introduce un correo electrónico válido.",
       },
     },
-    typing: { tools: "  herramientas:", analysis: "  análisis:" },
+    typing: {
+      role: "Full Stack Developer & Ingeniero Informático",
+      tools: "  herramientas:",
+      analysis: "  análisis:",
+    },
     notFound: {
       code: "// error 404 — ruta no encontrada",
       title: "Esta página no existe",
@@ -239,7 +243,7 @@ export const translations = {
     },
     hero: {
       available: "Available for projects",
-      role: "// Full Stack Developer & Database Engineer",
+      role: "// Full Stack Developer & Computer Engineer",
       tagline1:
         "I build web applications and software solutions that automate processes, organize information and improve the user experience.",
       tagline2:
@@ -430,7 +434,11 @@ export const translations = {
         invalidEmail: "Please enter a valid email address.",
       },
     },
-    typing: { tools: "  tools:", analysis: "  analysis:" },
+    typing: {
+      role: "Full Stack Developer & Computer Engineer",
+      tools: "  tools:",
+      analysis: "  analysis:",
+    },
     notFound: {
       code: "// error 404 — route not found",
       title: "This page doesn't exist",

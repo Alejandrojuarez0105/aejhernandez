@@ -4,7 +4,7 @@ import { ImageResponse } from "next/og";
 // Diseño CENTRADO: aunque WhatsApp recorte a un cuadrado central, el recorte
 // captura el badge "A" + nombre limpiamente, igual que el favicon.
 export const alt =
-  "Alejandro Emmanuel Juárez Hernández — Full Stack Developer & Database Engineer";
+  "Alejandro Emmanuel Juárez Hernández — Full Stack Developer & Ingeniero Informático";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -89,7 +89,7 @@ export default function OpengraphImage() {
             letterSpacing: 1,
           }}
         >
-          {"// Full Stack Developer & Database Engineer"}
+          {"// Full Stack Developer & Ingeniero Informático"}
         </div>
       </div>
     ),

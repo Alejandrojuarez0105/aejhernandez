@@ -1,7 +1,7 @@
 <h1 align="center">aejhernandez.dev — Portafolio personal</h1>
 
 <p align="center">
-  Sitio web personal y CV de <b>Alejandro Emmanuel Juárez Hernández</b> · Full Stack Developer &amp; Database Engineer
+  Sitio web personal y CV de <b>Alejandro Emmanuel Juárez Hernández</b> · Full Stack Developer &amp; Ingeniero Informático
 </p>
 
 <div align="center">
@@ -135,7 +135,7 @@ El sitio está desplegado en **[Vercel](https://vercel.com)** con dominio propio
 ---
 
 <div align="center">
-<i>Hecho por Alejandro Emmanuel Juárez Hernández · Full Stack Developer &amp; Database Engineer</i>
+<i>Hecho por Alejandro Emmanuel Juárez Hernández · Full Stack Developer &amp; Ingeniero Informático</i>
 <br>
 <a href="https://aejhernandez.dev">aejhernandez.dev</a> ·
 <a href="https://github.com/Alejandrojuarez0105">GitHub</a> ·

@@ -11,13 +11,14 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://aejhernandez.dev"),
   title: "Alejandro Emmanuel Juárez Hernández — Full Stack Developer",
   description:
-    "Full Stack Developer & Database Engineer. Construyo soluciones completas: backend sólido, frontend limpio y bases de datos bien modeladas.",
+    "Full Stack Developer & Ingeniero Informático. Construyo soluciones completas: backend sólido, frontend limpio y bases de datos bien modeladas.",
   alternates: {
     canonical: "/",
   },
   keywords: [
     "Full Stack Developer",
-    "Database Engineer",
+    "Ingeniero Informático",
+    "Computer Engineer",
     "React",
     "TypeScript",
     "Next.js",
@@ -30,7 +31,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Alejandro Emmanuel Juárez Hernández — Full Stack Developer",
     description:
-      "Full Stack Developer & Database Engineer. Backend, frontend y bases de datos.",
+      "Full Stack Developer & Ingeniero Informático. Backend, frontend y bases de datos.",
     url: "https://aejhernandez.dev",
     siteName: "aejhernandez.dev",
     locale: "es_ES",
@@ -40,7 +41,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Alejandro Emmanuel Juárez Hernández — Full Stack Developer",
     description:
-      "Full Stack Developer & Database Engineer. Backend, frontend y bases de datos.",
+      "Full Stack Developer & Ingeniero Informático. Backend, frontend y bases de datos.",
   },
 };
 
@@ -52,10 +53,10 @@ const personJsonLd = {
   name: "Alejandro Emmanuel Juárez Hernández",
   url: "https://aejhernandez.dev",
   image: "https://avatars.githubusercontent.com/u/144958850?v=4",
-  jobTitle: "Full Stack Developer & Database Engineer",
+  jobTitle: "Full Stack Developer & Ingeniero Informático",
   email: "aejhernandezdev@gmail.com",
   description:
-    "Full Stack Developer & Database Engineer. Construyo soluciones completas: desde la ingeniería de requisitos y el modelado de datos hasta el backend y la interfaz.",
+    "Full Stack Developer & Ingeniero Informático. Construyo soluciones completas: desde la ingeniería de requisitos y el modelado de datos hasta el backend y la interfaz.",
   sameAs: [
     "https://github.com/Alejandrojuarez0105",
     "https://www.linkedin.com/in/alejandro-emmanuel-juarez-hernandez",

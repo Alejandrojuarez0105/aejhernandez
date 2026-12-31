@@ -27,7 +27,7 @@ export default function Contact() {
     [
       ["  role", C],
       [":", O],
-      [' "Full Stack Developer & DB Engineer"', W],
+      [` "${t.typing.role}"`, W],
       [",", O],
     ],
     [["  email", C], [":", O], [' "aejhernandezdev@gmail.com"', W], [",", O]],
